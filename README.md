@@ -1,6 +1,6 @@
 # Md. Nazmul Huda — Humanitarian Data, MEAL & Digital Transformation
 
-[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit_Site-00a8cc?style=for-the-badge)](https://YOUR-USERNAME.github.io/portfolio/)
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit_Site-00a8cc?style=for-the-badge)](https://Nazmul-DSBA.github.io/portfolio/)
 
 **MEAL & Information Management Specialist | 8+ Years of Humanitarian & Development Experience**
 
